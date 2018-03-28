@@ -1,4 +1,4 @@
-<img src="./full.png" alt="lumo logo" title="lumo" align="right" width="150" height="150" />
+<img src="https://github.com/anmonteiro/lumo/raw/master/logo/full.png" alt="lumo logo" title="lumo" align="right" width="150" height="150" />
 
 # Lumo
 
