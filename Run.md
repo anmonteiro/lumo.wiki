@@ -39,7 +39,7 @@ It is not always easy to identify which library is compatible, check with the
 library author if unsure - the error message won't help you.
 
 You can find a list of compatible libraries
-[here](https://github.com/anmonteiro/lumo/wiki/Lib-list).
+[here](https://github.com/anmonteiro/lumo/wiki/Compatible-libraries).
 
 ## Using Maven Libraries
 

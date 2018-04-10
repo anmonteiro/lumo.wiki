@@ -12,7 +12,7 @@ long running servers.
 
  - [Install](https://github.com/anmonteiro/lumo/wiki/Install)
  - [Run](https://github.com/anmonteiro/lumo/wiki/Run)
- - [Compatible Libs](https://github.com/anmonteiro/lumo/wiki/Lib-list)
+ - [Compatible Libs](https://github.com/anmonteiro/lumo/wiki/Compatible-libraries)
  - [Invoke Node](https://github.com/anmonteiro/lumo/wiki/Invoke-node)
  - [Command Line Options](https://github.com/anmonteiro/lumo/wiki/Cli-options)
 
