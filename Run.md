@@ -38,19 +38,10 @@ specifically tailored for self-host ClojureScript.
 It is not always easy to identify which library is compatible, check with the
 library author if unsure - the error message won't help you.
 
-Here is a non-exhaustive list of the known compatible library:
+You can find a list of compatible libraries
+[here](https://github.com/anmonteiro/lumo/wiki/Lib-list).
 
- - [![Clojars Project](https://img.shields.io/clojars/v/andare.svg)](https://clojars.org/andare)
- - [![Clojars Project](https://img.shields.io/clojars/v/expound.svg)](https://clojars.org/expound)
- - [![Clojars Project](https://img.shields.io/clojars/v/honeysql.svg)](https://clojars.org/honeysql) [![NPM Version](https://img.shields.io/npm/v/@honeysql/honeysql.svg)](https://www.npmjs.org/package/@honeysql/honeysql)
- - [![Clojars Project](https://img.shields.io/clojars/v/net.cgrand/macrovich.svg)](https://clojars.org/net.cgrand/macrovich) [![NPM Version](https://img.shields.io/npm/v/macrovich.svg)](https://www.npmjs.org/package/macrovich)
- - [![Clojars Project](https://img.shields.io/clojars/v/com.rpl/specter.svg)](https://clojars.org/com.rpl/specter)
- - [![Clojars Project](https://img.shields.io/clojars/v/net.cgrand/xforms.svg)](https://clojars.org/net.cgrand/xforms) [![NPM Version](http://img.shields.io/npm/v/xforms.svg)](https://www.npmjs.org/package/xforms)
-
-The above list also includes library that have
-for `npm` deployment. See below.
-
-## Using Downloaded Libraries
+## Using Maven Libraries
 
 The `-c` (`--classpath`) option is used to specify where to search for source
 code as either directories, or packaged inside JAR files.
@@ -75,9 +66,10 @@ those to `lib` as well, and add them to the command line.
 Don't be afraid to add these libraries to version control: ClojureScript
 libraries tend to be quite small.
 
-## Using Maven Repository Artifacts
+### Artifacts in your local repository
 
-Lumo can also use artifacts in your local Maven repository.
+Lumo can also use artifacts in your local Maven repository (typically found at
+`$HOME/.m2`):
 
 ```shell
   $ lumo -c src -D org.clojure/tools.cli:0.3.5 -m roll.dice --text 1d20
