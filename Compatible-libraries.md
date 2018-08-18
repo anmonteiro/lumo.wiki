@@ -10,4 +10,4 @@ Here is a non-exhaustive list of the known compatible library:
  - [![Clojars Project](https://img.shields.io/clojars/v/com.rpl/specter.svg)](https://clojars.org/com.rpl/specter)
  - [![Clojars Project](https://img.shields.io/clojars/v/net.cgrand/xforms.svg)](https://clojars.org/net.cgrand/xforms) [![NPM Version](http://img.shields.io/npm/v/xforms.svg)](https://www.npmjs.org/package/xforms)
 
-The above list also includes library that have for `npm` deployment.
+The above list also includes library that have been deployed on `npm`.
