@@ -60,5 +60,5 @@ See [CONTRIBUTING.md][contrib].
 [brew]: https://brew.sh
 [docker]: https://www.docker.com
 [docker-img]: https://store.docker.com/community/images/anmonteiro/lumo
-[github-latest]: https://github.com/anmonteiro/lumo/releases/latest>
+[github-latest]: https://github.com/anmonteiro/lumo/releases/latest
 [contrib]: https://github.com/anmonteiro/lumo/blob/master/CONTRIBUTING.md
