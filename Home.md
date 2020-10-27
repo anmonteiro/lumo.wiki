@@ -6,7 +6,7 @@
 [Node.js][node] and the V8 JavaScript engine.  It starts up instantaneously and
 has out-of-the-box access to the entire Node.js ecosystem.
 
-Lumo is excels at creating fast starting command line utilities, equally with
+Lumo excels at creating fast starting command line utilities, as well as
 long running servers.
 
 
